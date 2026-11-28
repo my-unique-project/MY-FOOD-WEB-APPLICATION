@@ -24,7 +24,7 @@ const MENU_ITEMS = [
   { id: 20, name: "Classic Tiramisu",       price: 229, image: "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=600&q=80" }
 ];
 
-const API_URL = "https://my-food-web-app-backend.onrender.com";
+const API_URL = "https://my-food-web-app-backend.onrender.com/api/orders";
 const FALLBACK_IMG =
   "data:image/svg+xml;charset=UTF-8," +
   encodeURIComponent(
